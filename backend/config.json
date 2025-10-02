@@ -1,0 +1,21 @@
+{
+  "scanning": {
+    "datecutoffYears": 7,
+    "excludeFolders": [
+      "archive",
+      "backup",
+      "old",
+      "temp",
+      "trash",
+      "contractors",
+      "subcontractors"
+    ],
+    "excludeFilePatterns": [
+      "^~\\$",
+      "\\.tmp$",
+      "thumbs\\.db$",
+      "\\.DS_Store$",
+      "desktop\\.ini$"
+    ]
+  }
+}

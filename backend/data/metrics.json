@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1759380496715.7646,
+    "metric_type": "TRIFR",
+    "metric_value": 10.63971272775635,
+    "period_start": null,
+    "period_end": null,
+    "source_sheet": "Sheet1",
+    "source_cell": "B4",
+    "confidence": 0.7999999999999999,
+    "document_id": 1759380496663,
+    "extracted_at": "2025-10-02T04:48:16.715Z"
+  }
+]
